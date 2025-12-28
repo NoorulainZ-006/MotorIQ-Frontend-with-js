@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MotorIQ - Your Ultimate Car Information Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <a href="index.html" class="logo">
+      <img src="images/MotorIQ.png" alt="MotorIQ Logo">
+      <h3>Motor<span>IQ</span></h3>
+    </a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="cars.html">Cars</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="mobile-toggle" aria-label="Toggle menu">☰</button>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Your Ultimate <span class="highlight">Car Information</span> Hub</h1>
+      <p>Explore the world of automobiles with detailed specs, pricing, and expert reviews. Discover your perfect ride today.</p>
+      <button onclick="location.href='cars.html'" class="btn">Explore Cars</button>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section class="section container">
+    <h2 class="section-title">Our Services</h2>
+    <p class="section-subtitle">Everything you need to make an informed decision about your next vehicle</p>
+    
+    <div class="info-row">
+      <div class="info-card">
+        <h3>Vehicle Specifications</h3>
+        <p>Comprehensive engine specs, power output, torque ratings, fuel type, and performance figures for all major models in the market.</p>
+      </div>
+
+      <div class="info-card">
+        <h3>Price & Ownership Cost</h3>
+        <p>Accurate pricing information, maintenance cost expectations, and detailed fuel efficiency estimates to help you budget.</p>
+      </div>
+
+      <div class="info-card">
+        <h3>Reviews & Comparisons</h3>
+        <p>Expert reviews, side-by-side comparisons, and recommended alternatives across different budgets and categories.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- POPULAR CARS SECTION -->
+  <section class="section container">
+    <h2 class="section-title">Popular Cars</h2>
+    <p class="section-subtitle">Click any car to see full details including specs, images, and price estimates</p>
+
+    <div class="cars-grid">
+      <a href="cars.html?car=porsche-911" class="car-card">
+        <img src="images/porsche.jpg" alt="Porsche 911">
+        <div class="card-body">
+          <h4>Porsche 911</h4>
+          <div class="meta">
+            <span>8.5 km/l</span>
+            <span>•</span>
+            <span>$120,000</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="cars.html?car=lamborghini-aventador" class="car-card">
+        <img src="images/lamborghini.jpg" alt="Lamborghini Aventador">
+        <div class="card-body">
+          <h4>Lamborghini Aventador</h4>
+          <div class="meta">
+            <span>5 km/l</span>
+            <span>•</span>
+            <span>$400,000</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="cars.html?car=bmw-m4" class="car-card">
+        <img src="images/bmw.jpg" alt="BMW M4">
+        <div class="card-body">
+          <h4>BMW M4</h4>
+          <div class="meta">
+            <span>9 km/l</span>
+            <span>•</span>
+            <span>$75,000</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="cars.html?car=audi-r8" class="car-card">
+        <img src="images/audi.jpg" alt="Audi R8">
+        <div class="card-body">
+          <h4>Audi R8</h4>
+          <div class="meta">
+            <span>7 km/l</span>
+            <span>•</span>
+            <span>$170,000</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="cars.html?car=mercedes-amg-gt" class="car-card">
+        <img src="images/mercedes.png" alt="Mercedes AMG GT">
+        <div class="card-body">
+          <h4>Mercedes AMG GT</h4>
+          <div class="meta">
+            <span>8 km/l</span>
+            <span>•</span>
+            <span>$140,000</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="cars.html?car=ford-mustang" class="car-card">
+        <img src="images/mustang.png" alt="Ford Mustang">
+        <div class="card-body">
+          <h4>Ford Mustang</h4>
+          <div class="meta">
+            <span>8 km/l</span>
+            <span>•</span>
+            <span>$55,000</span>
+          </div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- REVIEWS SECTION -->
+  <section class="reviews">
+    <div class="container">
+      <h2 class="section-title">Customer Reviews</h2>
+      <p class="section-subtitle">What our users say about MotorIQ</p>
+
+      <div class="review-container">
+        <div class="review-box">
+          <h3>Ayyan Khan</h3>
+          <div class="stars">★★★★★</div>
+          <p>Best car info website! Very clean and easy to understand. Found exactly what I was looking for.</p>
+        </div>
+
+        <div class="review-box">
+          <h3>Hamza Ali</h3>
+          <div class="stars">★★★★☆</div>
+          <p>Loved the UI and car details section. Very helpful for comparing different models!</p>
+        </div>
+
+        <div class="review-box">
+          <h3>Sara Malik</h3>
+          <div class="stars">★★★★★</div>
+          <p>Accurate pricing and mileage info. Highly recommended for anyone looking to buy a car!</p>
+        </div>
+
+        <div class="review-box">
+          <h3>Ali Haider</h3>
+          <div class="stars">★★★★☆</div>
+          <p>Car details are amazing and quite helpful. Great resource for automotive enthusiasts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>MotorIQ</h4>
+          <p>Your ultimate destination for comprehensive car information, specifications, and expert reviews.</p>
+          <div class="social">
+            <a href="https://www.youtube.com/" target="_blank">YouTube</a>
+            <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+            <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+          </div>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 12px;">
+            <a href="index.html" style="color: var(--gray-300); text-decoration: none;">Home</a>
+            <a href="about.html" style="color: var(--gray-300); text-decoration: none;">About</a>
+            <a href="cars.html" style="color: var(--gray-300); text-decoration: none;">Cars</a>
+            <a href="contact.html" style="color: var(--gray-300); text-decoration: none;">Contact</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2025 MotorIQ. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

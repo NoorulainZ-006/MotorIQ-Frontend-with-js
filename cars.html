@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Cars - MotorIQ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <a href="index.html" class="logo">
+      <img src="images/MotorIQ.png"alt="MotorIQ Logo">
+      <h3>Motor<span>IQ</span></h3>
+    </a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="cars.html">Cars</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="mobile-toggle" aria-label="Toggle menu">☰</button>
+  </header>
+
+  <!-- CARS SECTION -->
+  <section class="section container" style="padding-top: 120px;">
+    <h2 class="section-title">All Cars</h2>
+    <p class="section-subtitle">Click any card to view full details, specifications, and images</p>
+
+    <div class="cars-grid" id="carsGrid">
+      <!-- Cars will be dynamically loaded by JavaScript -->
+    </div>
+  </section>
+
+  <!-- CAR DETAIL MODAL -->
+  <div class="modal" id="carModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 id="modalCarName">Car Name</h2>
+        <button class="close-modal" onclick="closeCarModal()">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="car-detail">
+          <div class="car-gallery">
+            <img id="modalCarImage" src="/placeholder.svg" alt="Car Image">
+          </div>
+          <div class="car-info">
+            <h3>Overview</h3>
+            <p id="modalCarDescription"></p>
+
+            <div class="specs" id="modalCarSpecs">
+              <!-- Specs will be loaded dynamically -->
+            </div>
+
+            <div class="price-section">
+              <div class="price-label">Estimated Price</div>
+              <div class="price" id="modalCarPrice"></div>
+            </div>
+
+            <div class="btn-group">
+              <button onclick="closeCarModal()" class="btn btn-outline">Back to Cars</button>
+              <button onclick="location.href='contact.html'" class="btn">Contact Seller</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>MotorIQ</h4>
+          <p>Your ultimate destination for comprehensive car information, specifications, and expert reviews.</p>
+          <div class="social">
+            <a href="https://www.youtube.com/" target="_blank">YouTube</a>
+            <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+            <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+          </div>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 12px;">
+            <a href="index.html" style="color: var(--gray-300); text-decoration: none;">Home</a>
+            <a href="about.html" style="color: var(--gray-300); text-decoration: none;">About</a>
+            <a href="cars.html" style="color: var(--gray-300); text-decoration: none;">Cars</a>
+            <a href="contact.html" style="color: var(--gray-300); text-decoration: none;">Contact</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2025 MotorIQ. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="cars-data.js"></script>
+</body>
+</html>
